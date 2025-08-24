@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+jinja2
+python-multipart
+numpy
+Pillow
+scikit-image
+onnxruntime
+pydantic
+fpdf
+
